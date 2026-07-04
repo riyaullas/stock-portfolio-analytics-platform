@@ -1,7 +1,5 @@
 from datetime import date
-
 from pydantic import BaseModel
-
 
 class TransactionCreate(BaseModel):
     portfolio_id: int
