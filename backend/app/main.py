@@ -1,3 +1,4 @@
+from app.api.valuation_routes import router as valuation_router
 from app.api.asset_routes import router as asset_router
 from fastapi import FastAPI
 from app.api.analytics_routes import (router as analytics_router)
@@ -13,6 +14,7 @@ app.include_router(asset_router)
 app.include_router(analytics_router)
 app.include_router(transaction_router)
 app.include_router(holdings_router)
+app.include_router(valuation_router)
 
 @app.get("/")
 def root():
