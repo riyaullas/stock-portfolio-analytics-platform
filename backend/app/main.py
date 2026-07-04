@@ -2,6 +2,7 @@ from app.api.asset_routes import router as asset_router
 from fastapi import FastAPI
 from app.api.analytics_routes import (router as analytics_router)
 from app.api.portfolio_routes import router as portfolio_router
+from app.api.transaction_routes import (router as transaction_router)
 
 app = FastAPI(
     title="Stock Portfolio Analytics Platform"
@@ -10,6 +11,7 @@ app = FastAPI(
 app.include_router(portfolio_router)
 app.include_router(asset_router)
 app.include_router(analytics_router)
+app.include_router(transaction_router)
 
 @app.get("/")
 def root():
